@@ -1,0 +1,107 @@
+*{
+    margin:0; 
+    padding:0;
+ }
+
+section{
+    padding:2rem 5%;
+}
+
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:1rem;
+    flex-flow: column;
+    background-color: var(--black);
+    min-height: 8rem;
+ }
+ 
+ .heading h3{
+     font-size: 2rem;
+     color:var(--white);
+     text-transform: capitalize;
+  }
+  
+  .heading p{
+     font-size: 1.5rem;
+     color:var(--light-color);
+  }
+  
+  .heading p a{
+     color:var(--blue);
+  }
+  
+  .heading p a:hover{
+     text-decoration: underline;
+     color:var(--white);
+  }
+
+/*Banner*/
+.home .home-slider .slide{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:2rem; 
+    padding-top: 0rem;
+}
+
+.banner1 {
+    height: 55vh;
+    width: 100%;
+    background-image: url("/img/hosp.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+}
+
+.banner-content1{
+    font-size: 2rem;
+    margin-top: 5px;
+}
+
+.about .box-con{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 28rem); /* Reduced from 35rem */
+    gap:1.5rem;
+    align-items: flex-start;
+    justify-content: center;
+    margin-top: 45px;
+    margin-bottom: 45px;
+}
+
+.about .box-con .bx{
+    background-color: var(--white);
+    border-radius: .5rem;
+    padding:1.5rem; /* Reduced padding */
+    text-align: center;
+    box-shadow: var(--box-shadow);
+}
+
+.about .box-con .bx img{
+    width: 100%;
+    margin-bottom: 1rem; /* Reduced spacing */
+    height: 18rem; /* Reduced height */
+    padding:.4rem;
+    overflow: hidden;
+    position: relative;
+    border-radius: 1.5rem;
+    object-fit: cover;
+}
+
+.about .box-con .bx h3{
+    font-size: 1.5rem; /* Reduced font size */
+    color:var(--black);
+}
+
+.about .box-con .bx p{
+    padding:.8rem 0; /* Slightly reduced padding */
+    line-height: 1.8;
+    font-size: 1.2rem; /* Reduced font size */
+    color:var(--light-color);
+}

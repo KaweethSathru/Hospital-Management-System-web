@@ -1,0 +1,58 @@
+.footer .grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+   gap: 1.5rem;
+   align-items: stretch; /* ensures all boxes stretch to equal height */
+}
+
+.footer .grid .bxx {
+   border: var(--border);
+   padding: 1rem;
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: center; /* center content vertically */
+   height: 100%; /* ensure flex stretches */
+   min-height: 200px; /* adjust as needed to create visual balance */
+}
+
+ 
+ .footer .grid .bxx img{
+    height: 4rem;
+    width: 100%;
+    object-fit: contain;
+    margin-bottom: .5rem;
+ }
+ 
+ .footer .grid .bxx h3{
+    margin:1rem 0;
+    font-size: .8rem;
+    color:var(--black);
+    text-transform: capitalize;
+ }
+ 
+ .footer .grid .bxx p,
+ .footer .grid .bxx a{
+    display: block;
+    font-size: 1rem;
+    color:var(--light-color);
+    line-height: .8;
+ }
+ 
+ .footer .grid .bxx a:hover{
+    text-decoration: underline;
+ }
+ 
+ .credit{
+    padding:1.5rem .5rem;
+    text-align: center;
+    background-color: var(--black);
+    color:var(--white);
+    font-size: 1rem;
+    text-transform: capitalize;
+    /* padding-bottom: 10rem; */
+ }
+ 
+ .credit span{
+    color:var(--blue);
+ }
